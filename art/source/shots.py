@@ -59,11 +59,12 @@ def face():
 def wall():
     reset(); random.seed(3); g=group((2.85,1,.1),(0,0,-.5)); fr=metal((.04,.045,.055),.3,3)
     planet(30,(-20,60,-30),.8); sun((.6,.5,-.3),3,(1,.8,.6),'key')
-    for i in range(24):
-        c,r=i%6,i//6; x=(c-2.5)*1.22; z=(1.5-r)*1.22; y=random.uniform(-.35,.35)
+    # 26 panels, one for each tool: a 6 by 4 wall and two more beside its first column, above and below the title.
+    for c,r in [(i%6,i//6) for i in range(24)]+[(-1,0),(-1,3)]:
+        k=max(c,0); x=(c-2.5)*1.22; z=(1.5-r)*1.22; y=random.uniform(-.35,.35)
         box((1.08,.35,1.08),(x,y,z),.05,fr,g); col=[(.4,.75,1),(.55,.85,1),(.3,.6,1)][(c+r)%3]
-        box((.86,.03,.86),(x,y-.17,z),.012,glow(col,1.6,f'c{c}'),g); box((.7,.05,.7),(x,y-.185,z),.03,metal((.01,.012,.016),.18,0,coat=1),g)
-        box((.26,.02,.05),(x,y-.216,z),.008,glow(col,7,f'c{c}'),g)
+        box((.86,.03,.86),(x,y-.17,z),.012,glow(col,1.6,f'c{k}'),g); box((.7,.05,.7),(x,y-.185,z),.03,metal((.01,.012,.016),.18,0,coat=1),g)
+        box((.26,.02,.05),(x,y-.216,z),.008,glow(col,7,f'c{k}'),g)
     area((-5,-6,6),(3,0,0),4,350,(.5,.7,1),'key'); area((8,5,4),(3,0,0),4,700,(.5,.7,1),'key')
     cam((-1.6,-12.5,-.4),(.75,0,.05),42)
 PASSES={'title':([('base',['sun','key'])],[f's{i}' for i in range(13)]),'gate':([('base',['base','sun','key']),('core',['core'])]+[(f'g{i}',[f'g{i}']) for i in range(6)],[]),

@@ -48,7 +48,7 @@ def array():
     for f in range(N):
         k=fl[f%30] if f<30 else .92+.08*math.sin(f); yield b*(1+.05*math.sin(2*math.pi*f/N))+bad*k+T+s1[...,None]*C(.35,1,.65)*1.1+s2[...,None]*C(1,.16,.08)*(.5+1.2*k),{}
 def wall():
-    b=L('wall','base'); al=b[...,3:4].clip(0,1); c=[L('wall',f'c{i}')[...,:3] for i in range(6)]; T=card('24','TOOLS')
+    b=L('wall','base'); al=b[...,3:4].clip(0,1); c=[L('wall',f'c{i}')[...,:3] for i in range(6)]; T=card('26','TOOLS')
     for f in range(N):
         a=b[...,:3]
         for i in range(6): a=a+c[i]*(.22+1.25*max(0,math.cos(2*math.pi*(f/N-i/9)))**4)

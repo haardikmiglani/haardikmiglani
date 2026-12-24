@@ -18,9 +18,9 @@ Software used to have one kind of user. Now it has two: developers, and the AI a
 
 **[API Rehearsal](https://github.com/haardikmiglani/api-rehearsal)** turns an OpenAPI spec, a cURL command or your docs into contract tests that check the data as well as the status code.
 
-<a href="https://www.haardik.in/tools"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/tools-still.webp"><img src="art/tools.webp" width="100%" alt="24 Tools: a wall of 24 glowing panels in space"></picture></a>
+<a href="https://www.haardik.in/tools"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/tools-still.webp"><img src="art/tools.webp" width="100%" alt="26 Tools: a wall of 26 glowing panels in space"></picture></a>
 
-**[24 free developer tools](https://www.haardik.in/tools)**, no sign-up: [JSON formatter](https://www.haardik.in/tools/json-formatter), [JWT decoder](https://www.haardik.in/tools/jwt-decoder), [regex tester](https://www.haardik.in/tools/regex-tester), [API client](https://www.haardik.in/tools/api-runner), [webhook signature debugger](https://www.haardik.in/tools/webhook-signature-debugger), [WhatsApp API tester](https://www.haardik.in/tools/whatsapp-api-tester) and more.
+**[26 free developer tools](https://www.haardik.in/tools)**, no sign-up: [JSON formatter](https://www.haardik.in/tools/json-formatter), [JWT decoder](https://www.haardik.in/tools/jwt-decoder), [regex tester](https://www.haardik.in/tools/regex-tester), [API client](https://www.haardik.in/tools/api-runner), [webhook tester](https://www.haardik.in/tools/webhook-tester), [WhatsApp API tester](https://www.haardik.in/tools/whatsapp-api-tester) with a [template builder](https://www.haardik.in/tools/whatsapp-api-tester/template-builder), [bank statement to Excel](https://www.haardik.in/tools/bank-statement-converter) and more.
 
 ## Contact
 
