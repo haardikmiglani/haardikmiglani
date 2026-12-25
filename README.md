@@ -18,9 +18,23 @@ Software used to have one kind of user. Now it has two: developers, and the AI a
 
 **[API Rehearsal](https://github.com/haardikmiglani/api-rehearsal)** turns an OpenAPI spec, a cURL command or your docs into contract tests that check the data as well as the status code.
 
-<a href="https://www.haardik.in/tools"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/tools-still.webp"><img src="art/tools.webp" width="100%" alt="26 Tools: a wall of 26 glowing panels in space"></picture></a>
+<a href="https://github.com/haardikmiglani/whatsapp-template-checker"><img src="art/templates.webp" width="100%" alt="WhatsApp Template Checker: red pen marks on a message template"></a>
 
-**[26 free developer tools](https://www.haardik.in/tools)**, no sign-up: [JSON formatter](https://www.haardik.in/tools/json-formatter), [JWT decoder](https://www.haardik.in/tools/jwt-decoder), [regex tester](https://www.haardik.in/tools/regex-tester), [API client](https://www.haardik.in/tools/api-runner), [webhook tester](https://www.haardik.in/tools/webhook-tester), [WhatsApp API tester](https://www.haardik.in/tools/whatsapp-api-tester) with a [template builder](https://www.haardik.in/tools/whatsapp-api-tester/template-builder), [bank statement to Excel](https://www.haardik.in/tools/bank-statement-converter) and more.
+**[WhatsApp Template Checker](https://github.com/haardikmiglani/whatsapp-template-checker)** finds what Meta could reject in a message template before you submit it. Use it in the browser, the terminal or a pull request.
+
+<a href="https://github.com/haardikmiglani/payment-callback-rehearsal"><img src="art/callbacks.webp" width="100%" alt="Payment Callback Rehearsal: callbacks that arrive twice, late and forged"></a>
+
+**[Payment Callback Rehearsal](https://github.com/haardikmiglani/payment-callback-rehearsal)** sends your own server the signed webhooks a sandbox never sends: twice, five at once, late and forged. It works with any language.
+
+<a href="https://github.com/haardikmiglani/api-go-live-planner"><img src="art/planner.webp" width="100%" alt="API Go-Live Planner: a departure board of missing answers"></a>
+
+**[API Go-Live Planner](https://github.com/haardikmiglani/api-go-live-planner)** reads a partner’s API documentation and finds what it leaves out. You get the questions to send, a test checklist and a dated plan.
+
+<a href="https://www.haardik.in/tools"><picture><source media="(prefers-reduced-motion: reduce)" srcset="art/tools-still.webp"><img src="art/tools.webp" width="100%" alt="29 Tools: a wall of 29 glowing panels in space"></picture></a>
+
+**[29 free developer tools](https://www.haardik.in/tools)**, no sign-up: [JSON formatter](https://www.haardik.in/tools/json-formatter), [JWT decoder](https://www.haardik.in/tools/jwt-decoder), [regex tester](https://www.haardik.in/tools/regex-tester), [API client](https://www.haardik.in/tools/api-runner), [webhook tester](https://www.haardik.in/tools/webhook-tester), [WhatsApp API tester](https://www.haardik.in/tools/whatsapp-api-tester) with a [template builder](https://www.haardik.in/tools/whatsapp-api-tester/template-builder), [bank statement to Excel](https://www.haardik.in/tools/bank-statement-converter) and more.
+
+Four of them also work inside Claude, ChatGPT, Codex and other assistants, through the [MCP servers at mcp.haardik.in](https://mcp.haardik.in).
 
 ## Contact
 

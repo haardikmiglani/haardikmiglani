@@ -59,8 +59,8 @@ def face():
 def wall():
     reset(); random.seed(3); g=group((2.85,1,.1),(0,0,-.5)); fr=metal((.04,.045,.055),.3,3)
     planet(30,(-20,60,-30),.8); sun((.6,.5,-.3),3,(1,.8,.6),'key')
-    # 26 panels, one for each tool: a 6 by 4 wall and two more beside its first column, above and below the title.
-    for c,r in [(i%6,i//6) for i in range(24)]+[(-1,0),(-1,3)]:
+    # 29 panels, one for each tool: a 6 by 4 wall, and five more beside it, above and below the title.
+    for c,r in [(i%6,i//6) for i in range(24)]+[(-1,0),(-1,3),(-2,0),(-2,3),(-3,0)]:
         k=max(c,0); x=(c-2.5)*1.22; z=(1.5-r)*1.22; y=random.uniform(-.35,.35)
         box((1.08,.35,1.08),(x,y,z),.05,fr,g); col=[(.4,.75,1),(.55,.85,1),(.3,.6,1)][(c+r)%3]
         box((.86,.03,.86),(x,y-.17,z),.012,glow(col,1.6,f'c{k}'),g); box((.7,.05,.7),(x,y-.185,z),.03,metal((.01,.012,.016),.18,0,coat=1),g)
